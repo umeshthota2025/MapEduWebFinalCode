@@ -1,0 +1,95 @@
+/** @format */
+
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root,
+.app,
+.content {
+  font-family: "Source Sance Pro", sans-serif;
+ 
+}
+.backImg {
+  background-image: url("https://c8.alamy.com/comp/P3730E/organization-management-word-cloud-concept-on-black-background-P3730E.jpg");
+  background-size: cover;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+.avater-image {
+  margin-top: 20px;
+}
+.signUpClass {
+  margin-top: 100px;
+}
+.createButton {
+  color: aliceblue;
+  text-align: center;
+}
+
+
+
+
+
+.menu-anchor {
+  background-color: #3C3972 !important; /* Slightly darker than #3C3972 for contrast */
+  color: white !important;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: all 0.3s ease-in-out;
+}
+
+.menu-anchor:hover {
+  background-color: #6865ae !important; /* Your sidebar color */
+  color: white !important;
+  padding: 6px 10px; /* Decreasing height & width slightly */
+  border-radius: 6px; /* Slightly rounded corners */
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Soft shadow for effect */
+}
+
+
+@media print {
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .print-container {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .print-row {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ccc;
+    padding: 8px 0;
+  }
+
+  .print-cell {
+    flex: 1;
+    max-width: 200px;
+    word-wrap: break-word;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
+

@@ -1,0 +1,13 @@
+@keyframes moveUp {
+    0% {
+      transform: translateY(100%);  /* Start from bottom */
+    }
+    100% {
+      transform: translateY(0);  /* End at the top */
+    }
+  }
+  
+  .table-body {
+    animation: moveUp 1.5s ease-in-out;  /* Duration and easing function */
+  }
+  

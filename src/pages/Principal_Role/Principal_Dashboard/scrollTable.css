@@ -1,0 +1,14 @@
+@keyframes scrollTable {
+    0% {
+      transform: translateY(0%);
+    }
+    100% {
+      transform: translateY(-100%);
+    }
+  }
+  
+  .scroll-animation {
+    display: inline-block;
+    animation: scrollTable 10s linear infinite;
+    animation-play-state: running;
+  }

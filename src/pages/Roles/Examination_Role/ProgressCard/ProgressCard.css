@@ -1,0 +1,79 @@
+/* Centering the card */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    padding: 20px;
+  }
+  
+  /* Card Styling */
+  .card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    width: 650px;
+    border: 1px solid #ccc;
+  }
+  
+  /* Report Background */
+  .report {
+    background-color: #fff3cd;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e0c200;
+  }
+  
+  /* Title & Subtitle */
+  .title {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    border-bottom: 2px solid black;
+    padding-bottom: 10px;
+  }
+  
+  .subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+  }
+  
+  /* Student Info Grid */
+  .info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: white;
+    border-radius: 5px;
+  }
+  
+  /* Table Styles */
+  .grade-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+  }
+  
+  .grade-table th,
+  .grade-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .grade-table th {
+    background-color: #444;
+    color: white;
+  }
+  
+  .grade-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  

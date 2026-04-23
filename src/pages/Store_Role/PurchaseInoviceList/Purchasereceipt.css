@@ -1,0 +1,43 @@
+/* @media print {
+  body, html {
+    margin: 0;
+    padding: 10mm 0; 
+  }
+  thead {
+    display: table-header-group !important;
+  }
+  tbody {
+    display: table-row-group;
+  }
+  tr {
+    page-break-inside: avoid;
+  }
+  .avoid-break {
+    page-break-inside: avoid;
+  }
+  .page-break {
+    page-break-after: always;
+    margin-bottom: 10mm; 
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    display: table;
+  }
+  tr, td, th {
+    border: 1px solid #888;
+    padding: 4px;
+  }
+} */
+
+@media print {
+  @page {
+    margin: 0; /* Remove all print margins */
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+  }
+  
+}

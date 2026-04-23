@@ -1,0 +1,9 @@
+.classroom-item {
+  cursor: pointer;
+  transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.classroom-item:hover {
+  color: #0054CB;
+  text-decoration: underline;
+}

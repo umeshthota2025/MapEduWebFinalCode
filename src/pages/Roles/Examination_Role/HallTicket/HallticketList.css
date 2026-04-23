@@ -1,0 +1,96 @@
+/* Hide on screen */
+.print-wrapper {
+  display: none;
+}
+
+/* Show & layout only in print */
+@media print {
+  .print-wrapper {
+    display: block !important;
+  }
+
+  .ticket-card {
+    /* width: 95%;
+    height: 45vh;  */
+    /* box-sizing: border-box; */
+    page-break-inside: avoid;
+    /* margin: 10px auto; */
+   
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+   @page {
+    size: A4 portrait;
+    margin: 20mm 10mm 20mm 10mm; /* Top, Right, Bottom, Left */
+  }
+}
+
+
+
+/* 
+@media print {
+  body {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    font-smooth: always;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #000 !important;
+    background: #fff !important;
+    font-size: 12pt !important;
+    font-family: "Arial", "Helvetica", sans-serif !important;
+  }
+
+  img {
+    max-width: 100% !important;
+    height: auto !important;
+    image-rendering: crisp-edges;
+    image-resolution: 300dpi;
+  }
+
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+    -webkit-box-shadow: none !important;
+  }
+
+  button,
+  .no-print {
+    display: none !important;
+  }
+
+  table,
+  th,
+  td {
+    border: 1px solid #000 !important;
+    border-collapse: collapse !important;
+    font-size: 11pt !important;
+    padding: 4pt !important;
+  }
+
+  .MuiPaper-root {
+    box-shadow: none !important;
+    border: 1px solid #000 !important;
+    margin: 0 !important;
+    padding: 10pt !important;
+  }
+
+  .hallticket-container {
+    width: 210mm !important;
+    min-height: 297mm !important;
+    margin: 0 auto !important;
+    padding: 20pt !important;
+    background: #fff !important;
+  }
+
+
+  h1, h2, h3, h4, h5, h6, .MuiTypography-root {
+    color: #000 !important;
+    font-weight: bold !important;
+    font-size: 14pt !important;
+  }
+} */

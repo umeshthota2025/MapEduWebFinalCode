@@ -1,0 +1,76 @@
+.payslip-container {
+  width: 850px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  background-color: white;
+}
+
+.payslip-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.company-logo-image {
+  height: 150px;
+}
+
+.company-details {
+  text-align: right;
+}
+
+.payslip-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.payslip-details {
+  margin-bottom: 20px;
+}
+
+.payslip-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.payslip-label {
+  width: 150px;
+  font-weight: bold;
+}
+
+.payslip-value {
+  width: 250px;
+  text-align: right;
+}
+
+.payslip-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.payslip-th, .payslip-td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+  background-color: white;
+}
+
+.net-pay-words {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.payslip-footer {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 20px;
+  color: #888;
+  background-color: white;
+}

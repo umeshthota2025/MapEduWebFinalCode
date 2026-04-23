@@ -1,0 +1,99 @@
+{
+  "name": "react_dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@fullcalendar/core": "5.11.3",
+    "@fullcalendar/daygrid": "5.11.3",
+    "@fullcalendar/interaction": "^5.11.3",
+    "@fullcalendar/list": "5.11.3",
+    "@fullcalendar/react": "^5.11.2",
+    "@fullcalendar/timegrid": "5.11.3",
+    "@mui/icons-material": "^5.16.14",
+    "@mui/material": "^5.16.14",
+    "@mui/styles": "^6.0.1",
+    "@mui/system": "^5.16.6",
+    "@mui/x-charts": "^7.23.6",
+    "@mui/x-data-grid": "5.17.10",
+    "@mui/x-date-pickers": "^7.22.2",
+    "@nivo/bar": "0.80.0",
+    "@nivo/core": "0.80.0",
+    "@nivo/geo": "0.80.0",
+    "@nivo/line": "0.80.0",
+    "@nivo/pie": "0.80.0",
+    "@pdf-lib/fontkit": "^1.1.1",
+    "@react-pdf/renderer": "^3.4.4",
+    "@testing-library/jest-dom": "^5.16.5",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0",
+    "axios": "^1.7.2",
+    "browser-image-compression": "^2.0.2",
+    "chart.js": "^4.4.7",
+    "date-fns": "^2.29.3",
+    "exceljs": "^4.4.0",
+    "file-saver": "^2.0.5",
+    "formik": "^2.4.6",
+    "framer-motion": "^12.18.1",
+    "html-to-image": "^1.11.11",
+    "html2canvas": "^1.4.1",
+    "html2pdf.js": "^0.10.3",
+    "json-server": "^1.0.0-alpha.23",
+    "jspdf": "^2.5.2",
+    "jspdf-autotable": "^3.8.4",
+    "jwt-decode": "^4.0.0",
+    "lucide-react": "^0.475.0",
+    "moment": "^2.30.1",
+    "pako": "^2.1.0",
+    "pdf-lib": "^1.17.1",
+    "react": "^18.2.0",
+    "react-beautiful-dnd": "^13.1.1",
+    "react-calendar": "^5.0.0",
+    "react-chartjs-2": "^5.2.0",
+    "react-datepicker": "^7.6.0",
+    "react-dom": "^18.2.0",
+    "react-icons": "^5.4.0",
+    "react-pdf": "^8.0.2",
+    "react-pro-sidebar": "1.0.0-alpha.7",
+    "react-router-dom": "^6.4.3",
+    "react-scripts": "^5.0.1",
+    "react-to-print": "^2.15.1",
+    "react-toastify": "^10.0.6",
+    "recharts": "^2.15.0",
+    "sweetalert": "^2.1.2",
+    "sweetalert2": "^11.14.1",
+    "web-vitals": "^2.1.4",
+    "xlsx": "^0.18.5",
+    "xlsx-style": "^0.8.13",
+    "yup": "^0.32.11"
+  },
+  "scripts": {
+    "start": "cross-env NODE_OPTIONS=--max-old-space-size=4096 react-scripts start --no-source-maps",
+    "build": "cross-env NODE_OPTIONS=--max-old-space-size=4096 react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "jspdf-font": "^1.0.7"
+  }
+}
